@@ -88,5 +88,5 @@ class ImagemSerializer(serializers.ModelSerializer):
     def get_url(self,obj):
         request = self.context.get("request")
         if request:
-            return request.build.absolute_uri(obj.imagem.url)
+            return request.build_absolute_uri(obj.imagem.url)
         return obj.imagem.url
