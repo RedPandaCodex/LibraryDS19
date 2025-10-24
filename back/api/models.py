@@ -26,7 +26,7 @@ class Editora(models.Model):
     site = models.URLField(null=True, blank=True)
 
     def __str__(self):
-        return self.nome
+        return self.editora
 
     
 class Livro(models.Model):
