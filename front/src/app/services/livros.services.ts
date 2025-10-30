@@ -19,7 +19,7 @@ export class LivrosService {
   private api = (environment.apiBase ?? '').replace(/\/+$/, '');
 
   // suas rotas CBV:
-  private baseList = `${this.api}/api/livros/`;   
+  private baseList = `${this.api}/api/livros`;   
   private baseDetail = `${this.api}/api/livros`;  
 
   listar(q?: LivroQuery): Observable<Livro[]> {
